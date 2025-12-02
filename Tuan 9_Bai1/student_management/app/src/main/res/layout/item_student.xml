@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android='http://schemas.android.com/apk/res/android'
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="horizontal"
-    android:padding="10dp"
+    android:padding="8dp"
     android:gravity="center_vertical">
 
-    <!-- Phần hiển thị thông tin Text -->
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -14,30 +13,25 @@
         android:orientation="vertical">
 
         <TextView
-            android:id="@+id/tvName"
-            android:layout_width="match_parent"
+            android:id="@+id/textViewName"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Lý Công Tiến"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="#333" />
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/tvMSSV"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="20225934"
-            android:textSize="14sp"
-            android:textColor="#666" />
+            android:id="@+id/textViewStudentId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
     </LinearLayout>
 
-    <!-- Icon delete -->
-    <ImageView
-        android:id="@+id/imgDelete"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:src="@android:drawable/ic_menu_delete"
-        android:clickable="true"
-        android:focusable="true"
+    <Button
+        android:id="@+id/buttonDelete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Xóa"
+        android:focusable="false"
         android:focusableInTouchMode="false" />
+
 </LinearLayout>
