@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable name="student" type="com.example.studentmanagementapplication.model.Student" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:text="Chỉnh sửa thông tin" android:textSize="20sp" android:layout_marginBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <EditText android:hint="MSSV" android:text="@={student.id}" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:hint="Họ tên" android:text="@={student.name}" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:hint="Số điện thoại" android:text="@={student.phone}" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:hint="Địa chỉ" android:text="@={student.address}" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <Button android:id="@+id/btnUpdate" android:text="Cập nhật" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btnDelete" android:text="Xóa Sinh Viên" android:backgroundTint="#F44336" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</layout>

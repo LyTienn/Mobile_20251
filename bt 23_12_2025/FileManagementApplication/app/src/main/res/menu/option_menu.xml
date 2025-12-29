@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_create_folder"
+        android:title="Tạo Thư Mục"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_create_file"
+        android:title="Tạo File Text"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_paste"
+        android:title="Dán (Paste)"
+        android:icon="@android:drawable/ic_menu_save"
+        app:showAsAction="ifRoom"
+        android:visible="false" />
+</menu>

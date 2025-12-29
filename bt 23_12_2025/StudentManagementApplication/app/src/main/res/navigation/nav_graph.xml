@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listStudentFragment">
+
+    <fragment
+        android:id="@+id/listStudentFragment"
+        android:name="com.example.studentmanagementapplication.controller.ListStudentFragment"
+        android:label="Danh sách sinh viên">
+        <action android:id="@+id/action_list_to_add" app:destination="@id/addStudentFragment" />
+        <action android:id="@+id/action_list_to_update" app:destination="@id/updateStudentFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addStudentFragment"
+        android:name="com.example.studentmanagementapplication.controller.AddStudentFragment"
+        android:label="Thêm sinh viên" />
+
+    <fragment
+        android:id="@+id/updateStudentFragment"
+        android:name="com.example.studentmanagementapplication.controller.UpdateStudentFragment"
+        android:label="Cập nhật sinh viên" />
+</navigation>
